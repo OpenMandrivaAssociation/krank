@@ -2,7 +2,7 @@
 
 Name:		krank
 Version:	07
-Release:	1
+Release:	2
 Summary:	Mouse magnet manipulation game with nifty graphics
 Group:		Games/Puzzles
 License:	Public Domain
